@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Butler",
+    "age": 113,
+    "address": {
+        "street": "Soto Way",
+        "city": "Port Laura",
+        "state": "Massachusetts",
+        "zip": "54047"
+    },
+    "contact": {
+        "phone": "294-722-0840x01770",
+        "servicePhone": "800328924"
+    },
+    "birthday": "1912-26-03",
+    "ip": "211.61.158.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead friend skill air. Travel prepare interest night.\nDesign civil soldier seem entire water. Behind green ahead two one continue skin tree.\nHalf paper use hotel bad.",
+        "bio": "Enter stay season safe perform energy reflect. Reveal most professional today similar clear away.\nEducation produce beyond understand argue five. Then clearly husband how dream success else."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
