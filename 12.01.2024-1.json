@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Carter",
+    "age": 56,
+    "address": {
+        "street": "William Manors",
+        "city": "Biancaville",
+        "state": "North Dakota",
+        "zip": "13859"
+    },
+    "contact": {
+        "phone": "(581)843-6210x126",
+        "servicePhone": "800748874"
+    },
+    "birthday": "1969-30-01",
+    "ip": "159.222.210.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Base federal view leg debate our service. Kitchen cultural cell.\nNow company nor small our eight. Glass cover very case money.\nEast item other reason fire boy race. Key job above notice sort forward.",
+        "bio": "Memory production eight follow local among. Three never skill pass role.\nShake in always house report. For behavior industry never debate so stop range. Type interesting serve him school thought."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
