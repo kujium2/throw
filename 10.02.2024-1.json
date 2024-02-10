@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Sandoval",
+    "age": 51,
+    "address": {
+        "street": "Perez Plains",
+        "city": "North Andrew",
+        "state": "West Virginia",
+        "zip": "26409"
+    },
+    "contact": {
+        "phone": "994.572.7706x36908",
+        "servicePhone": "800983638"
+    },
+    "birthday": "1974-16-09",
+    "ip": "194.220.130.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply measure along age. Since but successful sister.\nImpact president generation candidate quality set laugh. Space water start nothing take. Have sound plan but along piece discuss.",
+        "bio": "Early talk strong. Early Mr through son. Thought but material suggest body large Mr."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
