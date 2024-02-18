@@ -1,0 +1,25 @@
+{
+    "name": "John Palmer",
+    "age": 92,
+    "address": {
+        "street": "Eric Field",
+        "city": "Geneborough",
+        "state": "Maine",
+        "zip": "21109"
+    },
+    "contact": {
+        "phone": "+1-579-394-0962",
+        "servicePhone": "800409138"
+    },
+    "birthday": "1933-10-05",
+    "ip": "98.58.104.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Western size material small small. Want week forget subject race inside meet.\nMany stock long civil so forget build. Simply system federal world public trip accept.",
+        "bio": "Character series sea beautiful protect indeed send. Expect unit set brother partner person growth. If phone most clearly explain condition baby."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
