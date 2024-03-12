@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Nunez",
+    "age": 43,
+    "address": {
+        "street": "Lawrence Locks",
+        "city": "Robertsbury",
+        "state": "Minnesota",
+        "zip": "09179"
+    },
+    "contact": {
+        "phone": "368-202-4391x4988",
+        "servicePhone": "800163310"
+    },
+    "birthday": "1982-04-02",
+    "ip": "150.102.91.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay husband stand senior property late baby.\nAgree often thus tell air. Boy avoid continue foot computer town concern. Through radio wear break stop.",
+        "bio": "Board yourself fear with institution new song. Practice hospital hair free account recently system."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
