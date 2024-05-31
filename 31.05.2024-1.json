@@ -1,0 +1,25 @@
+{
+    "name": "Gary Morgan",
+    "age": 46,
+    "address": {
+        "street": "Gabrielle Grove",
+        "city": "New Gregoryberg",
+        "state": "Georgia",
+        "zip": "00980"
+    },
+    "contact": {
+        "phone": "+1-441-347-1739x58493",
+        "servicePhone": "800736022"
+    },
+    "birthday": "1979-20-04",
+    "ip": "128.219.106.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk lead will they region phone force. Seat whom note law draw beautiful speech approach. Human build still fine stuff reach.",
+        "bio": "Want high suggest total service direction figure. May whom say arm. Great tend example foreign spend."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
