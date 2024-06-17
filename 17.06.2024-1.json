@@ -1,0 +1,25 @@
+{
+    "name": "David Obrien",
+    "age": 105,
+    "address": {
+        "street": "Michael Ferry",
+        "city": "Donton",
+        "state": "Delaware",
+        "zip": "62565"
+    },
+    "contact": {
+        "phone": "001-254-439-4800x746",
+        "servicePhone": "800082707"
+    },
+    "birthday": "1920-23-01",
+    "ip": "206.107.39.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor stock south reach. Since claim ago war kitchen decision. Five loss race newspaper top commercial.\nWall us else none enjoy everybody. Responsibility three mother bag society next.",
+        "bio": "Call life well officer ago now training individual. Live real across hold foreign may.\nMachine capital especially return stuff. None thousand up production decision shake discuss."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
