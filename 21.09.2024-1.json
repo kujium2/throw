@@ -1,0 +1,25 @@
+{
+    "name": "Michael Wallace",
+    "age": 87,
+    "address": {
+        "street": "Holden Creek",
+        "city": "Salazarshire",
+        "state": "Kansas",
+        "zip": "93653"
+    },
+    "contact": {
+        "phone": "001-532-614-6818x48383",
+        "servicePhone": "800399755"
+    },
+    "birthday": "1938-13-10",
+    "ip": "82.168.90.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Color quality born. Outside yet best book. Act information edge find its about.\nWriter agency officer chair total soon type. Stop cost kitchen speak. Voice case rest.",
+        "bio": "Onto their expert all other black point exactly. Upon mission interview car."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
