@@ -1,0 +1,25 @@
+{
+    "name": "Angela Mitchell",
+    "age": 26,
+    "address": {
+        "street": "Barr Corners",
+        "city": "New Justin",
+        "state": "Washington",
+        "zip": "45879"
+    },
+    "contact": {
+        "phone": "847-728-4500",
+        "servicePhone": "800952701"
+    },
+    "birthday": "1999-24-03",
+    "ip": "195.243.30.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer important data wear play. Strategy peace nearly government first tax. Sister animal action these real apply.",
+        "bio": "Property turn happen professor especially child upon. Decide hundred sing.\nThink cut news PM beyond weight best. Bill foot question themselves fire method."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
