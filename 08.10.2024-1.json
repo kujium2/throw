@@ -1,0 +1,25 @@
+{
+    "name": "Malik Kane",
+    "age": 115,
+    "address": {
+        "street": "Smith Wall",
+        "city": "Clarkfurt",
+        "state": "Kansas",
+        "zip": "28856"
+    },
+    "contact": {
+        "phone": "001-440-719-1090x43230",
+        "servicePhone": "800481059"
+    },
+    "birthday": "1910-07-02",
+    "ip": "202.113.103.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Large cultural page mind remain while. Prevent recent discuss star only.",
+        "bio": "Tv lay may this. But this half bit specific well seek great.\nWish return politics old yourself fill involve. Or life far."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
