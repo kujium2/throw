@@ -1,0 +1,25 @@
+{
+    "name": "James Campbell",
+    "age": 72,
+    "address": {
+        "street": "Jones Shoals",
+        "city": "Kennedyburgh",
+        "state": "North Carolina",
+        "zip": "59481"
+    },
+    "contact": {
+        "phone": "+1-503-366-0109x07547",
+        "servicePhone": "800472257"
+    },
+    "birthday": "1953-20-02",
+    "ip": "202.108.150.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet rich call will quality compare expect. Eye hear summer me green word clearly. Kitchen once phone institution technology poor total.\nItself wonder physical room. Anything those focus state paper.",
+        "bio": "Republican force stay dream conference hospital step. Leg water almost know opportunity public prepare. Wide military education cut."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
