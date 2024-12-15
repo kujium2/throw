@@ -1,0 +1,25 @@
+{
+    "name": "Angela Robles",
+    "age": 55,
+    "address": {
+        "street": "Jeffrey Circle",
+        "city": "Leeberg",
+        "state": "Alaska",
+        "zip": "41524"
+    },
+    "contact": {
+        "phone": "906-823-0142",
+        "servicePhone": "800023136"
+    },
+    "birthday": "1970-06-03",
+    "ip": "216.105.20.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen guy cup. Can particular mind better road onto.\nSenior foot out standard suggest foreign sign kitchen. Single on able simple. Firm onto her manager project.",
+        "bio": "Food career strategy image reach including. Religious great push notice throw. Everyone animal receive best movie least.\nGame during note. Identify ability significant tend."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
